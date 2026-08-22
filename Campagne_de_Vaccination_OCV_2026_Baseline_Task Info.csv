@@ -1,88 +1,88 @@
 Task Information,,,,,,
 ID,Name,Duration,Start,Finish,Predecessors,Resource Names
-1,CAMPAGNE DE VACCINATION ,140 days,"3/2/26, 8:00?AM","9/11/26, 5:00?PM",,
-2,1. INITIATION ET CADRAGE,11 days,"3/2/26, 8:00?AM","3/16/26, 5:00?PM",,
-3,Réunion de lancement et accord ,2 days,"3/2/26, 8:00?AM","3/3/26, 5:00?PM",,Chef de projet;Coordinateur 
-4,Définition zone cible et ,3 days,"3/4/26, 8:00?AM","3/6/26, 5:00?PM",3,Chef de projet;Coordinateur 
-5,Rédaction de la charte projet,3 days,"3/9/26, 8:00?AM","3/11/26, 5:00?PM",4,Chef de projet
-6,[N] Préparation présentation de ,2 days,"3/12/26, 8:00?AM","3/13/26, 5:00?PM",5,Chef de projet;Coordinateur 
-7,Comité de pilotage : validation du ,1 day,"3/16/26, 8:00?AM","3/16/26, 5:00?PM",6,Chef de projet;Partenaires 
-8,JALON M1 : Projet approuvé,0 days,"3/16/26, 5:00?PM","3/16/26, 5:00?PM",7,
-9,2. EVALUATION ET MICRO-,13 days,"3/17/26, 8:00?AM","4/2/26, 5:00?PM",,
-10,Analyse des données ,4 days,"3/17/26, 8:00?AM","3/20/26, 5:00?PM",8,Coordinateur médical;Agents 
-11,Cartographie des sites de ,3 days,"3/19/26, 8:00?AM","3/23/26, 5:00?PM",10SS+2 days,Logisticien;Superviseurs de 
-12,Estimation cibles par site et ,3 days,"3/24/26, 8:00?AM","3/26/26, 5:00?PM",11,Coordinateur médical;Logisticien
-13,[N] Cadre logique et indicateurs ,3 days,"3/23/26, 8:00?AM","3/25/26, 5:00?PM",10,Coordinateur médical[50%];
-14,[N] Dispositif de suivi des ,3 days,"3/26/26, 8:00?AM","3/28/26, 5:00?PM",13,Agents données et M&E[200%]
-15,Élaboration du micro-plan,5 days,"3/27/26, 8:00?AM","4/2/26, 5:00?PM",12,Chef de projet;Coordinateur 
-16,JALON M2 : Micro-plan validé,0 days,"4/2/26, 5:00?PM","4/2/26, 5:00?PM",14;15,
-17,3. FINANCEMENT ET ,121 days,"3/27/26, 8:00?AM","9/11/26, 5:00?PM",,
-18,Élaboration du budget ,4 days,"3/27/26, 8:00?AM","4/1/26, 5:00?PM",12,Responsable admin et finance;
-19,Soumission de la requête au ,2 days,"4/2/26, 8:00?AM","4/3/26, 5:00?PM",18,Chef de projet;Responsable 
-20,Délai d'instruction bailleur ,15 days,"4/6/26, 8:00?AM","4/24/26, 5:00?PM",19,Partenaires externes
-21,JALON M3 : Financement ,0 days,"4/24/26, 5:00?PM","4/24/26, 5:00?PM",20,
-22,Recrutement du personnel de ,10 days,"4/27/26, 8:00?AM","5/8/26, 5:00?PM",21,Chef de projet[50%];Responsable 
-23,Contractualisation,3 days,"5/11/26, 8:00?AM","5/13/26, 5:00?PM",22,Responsable admin et finance
-24,[PROVISION] Réserve d'Urgence ,100 days,"4/27/26, 8:00?AM","9/11/26, 5:00?PM",21,
-25,4. DEMANDE ET ,40 days,"4/3/26, 8:00?AM","5/28/26, 5:00?PM",,
-26,Préparation du dossier de ,5 days,"4/3/26, 8:00?AM","4/9/26, 5:00?PM",16,Coordinateur médical;Chef de 
-27,Soumission de la requête à ,1 day,"4/10/26, 8:00?AM","4/10/26, 5:00?PM",26,Chef de projet;Partenaires 
-28,Instruction et décision d'allocation ,10 days,"4/13/26, 8:00?AM","4/24/26, 5:00?PM",27,Partenaires externes
-29,Production et expédition ,20 days,"4/27/26, 8:00?AM","5/22/26, 5:00?PM",28,Partenaires externes
-30,Dédouanement et réception ,4 days,"5/25/26, 8:00?AM","5/28/26, 5:00?PM",29,Logisticien;Partenaires externes
+1,CAMPAGNE DE VACCINATION ,140 days,"3/2/26, 8:00 AM","9/11/26, 5:00 PM",,
+2,1. INITIATION ET CADRAGE,11 days,"3/2/26, 8:00 AM","3/16/26, 5:00 PM",,
+3,RÃ©union de lancement et accord ,2 days,"3/2/26, 8:00 AM","3/3/26, 5:00 PM",,Chef de projet;Coordinateur 
+4,DÃ©finition zone cible et ,3 days,"3/4/26, 8:00 AM","3/6/26, 5:00 PM",3,Chef de projet;Coordinateur 
+5,RÃ©daction de la charte projet,3 days,"3/9/26, 8:00 AM","3/11/26, 5:00 PM",4,Chef de projet
+6,[N] PrÃ©paration prÃ©sentation de ,2 days,"3/12/26, 8:00 AM","3/13/26, 5:00 PM",5,Chef de projet;Coordinateur 
+7,ComitÃ© de pilotage : validation du ,1 day,"3/16/26, 8:00 AM","3/16/26, 5:00 PM",6,Chef de projet;Partenaires 
+8,JALON M1 : Projet approuvÃ©,0 days,"3/16/26, 5:00 PM","3/16/26, 5:00 PM",7,
+9,2. EVALUATION ET MICRO-,13 days,"3/17/26, 8:00 AM","4/2/26, 5:00 PM",,
+10,Analyse des donnÃ©es ,4 days,"3/17/26, 8:00 AM","3/20/26, 5:00 PM",8,Coordinateur mÃ©dical;Agents 
+11,Cartographie des sites de ,3 days,"3/19/26, 8:00 AM","3/23/26, 5:00 PM",10SS+2 days,Logisticien;Superviseurs de 
+12,Estimation cibles par site et ,3 days,"3/24/26, 8:00 AM","3/26/26, 5:00 PM",11,Coordinateur mÃ©dical;Logisticien
+13,[N] Cadre logique et indicateurs ,3 days,"3/23/26, 8:00 AM","3/25/26, 5:00 PM",10,Coordinateur mÃ©dical[50%];
+14,[N] Dispositif de suivi des ,3 days,"3/26/26, 8:00 AM","3/28/26, 5:00 PM",13,Agents donnÃ©es et M&E[200%]
+15,Ã‰laboration du micro-plan,5 days,"3/27/26, 8:00 AM","4/2/26, 5:00 PM",12,Chef de projet;Coordinateur 
+16,JALON M2 : Micro-plan validÃ©,0 days,"4/2/26, 5:00 PM","4/2/26, 5:00 PM",14;15,
+17,3. FINANCEMENT ET ,121 days,"3/27/26, 8:00 AM","9/11/26, 5:00 PM",,
+18,Ã‰laboration du budget ,4 days,"3/27/26, 8:00 AM","4/1/26, 5:00 PM",12,Responsable admin et finance;
+19,Soumission de la requÃªte au ,2 days,"4/2/26, 8:00 AM","4/3/26, 5:00 PM",18,Chef de projet;Responsable 
+20,DÃ©lai d'instruction bailleur ,15 days,"4/6/26, 8:00 AM","4/24/26, 5:00 PM",19,Partenaires externes
+21,JALON M3 : Financement ,0 days,"4/24/26, 5:00 PM","4/24/26, 5:00 PM",20,
+22,Recrutement du personnel de ,10 days,"4/27/26, 8:00 AM","5/8/26, 5:00 PM",21,Chef de projet[50%];Responsable 
+23,Contractualisation,3 days,"5/11/26, 8:00 AM","5/13/26, 5:00 PM",22,Responsable admin et finance
+24,[PROVISION] RÃ©serve d'Urgence ,100 days,"4/27/26, 8:00 AM","9/11/26, 5:00 PM",21,
+25,4. DEMANDE ET ,40 days,"4/3/26, 8:00 AM","5/28/26, 5:00 PM",,
+26,PrÃ©paration du dossier de ,5 days,"4/3/26, 8:00 AM","4/9/26, 5:00 PM",16,Coordinateur mÃ©dical;Chef de 
+27,Soumission de la requÃªte Ã  ,1 day,"4/10/26, 8:00 AM","4/10/26, 5:00 PM",26,Chef de projet;Partenaires 
+28,Instruction et dÃ©cision d'allocation ,10 days,"4/13/26, 8:00 AM","4/24/26, 5:00 PM",27,Partenaires externes
+29,Production et expÃ©dition ,20 days,"4/27/26, 8:00 AM","5/22/26, 5:00 PM",28,Partenaires externes
+30,DÃ©douanement et rÃ©ception ,4 days,"5/25/26, 8:00 AM","5/28/26, 5:00 PM",29,Logisticien;Partenaires externes
 Page 1,,,,,,
 ID,Name,Duration,Start,Finish,Predecessors,Resource Names
-31,JALON M4 : Vaccins reçus au ,0 days,"5/28/26, 5:00?PM","5/28/26, 5:00?PM",30,
-32,5. CHAINE DU FROID ET ,26 days,"4/3/26, 8:00?AM","5/8/26, 5:00?PM",,
-33,Évaluation de la capacité chaîne ,3 days,"4/3/26, 8:00?AM","4/6/26, 5:00?PM",16,Responsable chaîne du froid
-34,Renforcement / réhabilitation des ,7 days,"4/7/26, 8:00?AM","4/15/26, 5:00?PM",33,Responsable chaîne du froid;
-35,Achat des consommables,6 days,"4/27/26, 8:00?AM","5/4/26, 5:00?PM",21,Logisticien;Responsable admin et 
-36,Plan de transport et distribution,3 days,"4/3/26, 8:00?AM","4/6/26, 5:00?PM",15,Logisticien
-37,Prépositionnement des intrants ,4 days,"5/5/26, 8:00?AM","5/8/26, 5:00?PM",34;35,Logisticien;Superviseurs de 
-38,JALON M5 : Logistique prête,0 days,"5/8/26, 5:00?PM","5/8/26, 5:00?PM",36;37,
-39,6. FORMATION,36 days,"4/3/26, 8:00?AM","5/22/26, 5:00?PM",,
-40,Élaboration des modules et ,4 days,"4/3/26, 8:00?AM","4/7/26, 5:00?PM",16,Coordinateur médical
-41,Formation des formateurs (ToT),2 days,"5/14/26, 8:00?AM","5/15/26, 5:00?PM",23;40,Coordinateur médical;
-42,Formation des superviseurs,2 days,"5/18/26, 8:00?AM","5/19/26, 5:00?PM",41,Superviseurs de terrain[600%]
-43,Formation vaccinateurs et ,3 days,"5/20/26, 8:00?AM","5/22/26, 5:00?PM",42,Superviseurs de terrain[600%];
-44,JALON M6 : Équipes formées,0 days,"5/22/26, 5:00?PM","5/22/26, 5:00?PM",43,
-45,7. MOBILISATION SOCIALE ,10 days,"4/3/26, 8:00?AM","4/16/26, 5:00?PM",,
-46,Élaboration du plan de ,3 days,"4/3/26, 8:00?AM","4/6/26, 5:00?PM",16,Responsable mobilisation sociale
-47,Production des supports,6 days,"4/7/26, 8:00?AM","4/13/26, 5:00?PM",46,Responsable mobilisation sociale
-48,Engagement des leaders et ,4 days,"4/7/26, 8:00?AM","4/11/26, 5:00?PM",46,Responsable mobilisation 
-49,Sensibilisation porte-à-porte J-3 ,3 days,"4/14/26, 8:00?AM","4/16/26, 5:00?PM",47;48,Responsable mobilisation 
-50,JALON M7 : Communauté ,0 days,"4/16/26, 5:00?PM","4/16/26, 5:00?PM",49,
-51,8. MISE EN OEUVRE (ROUND ,9 days,"5/29/26, 8:00?AM","6/10/26, 5:00?PM",,
-52,Briefing pré-campagne et ,1 day,"5/29/26, 8:00?AM","5/29/26, 5:00?PM",31;38;44;50,Chef de projet;Superviseurs de 
-53,Vaccination Round 1,5 days,"6/1/26, 8:00?AM","6/5/26, 5:00?PM",52,Équipes de vaccination;
-54,Supervision et monitoring ,5 days,"6/1/26, 8:00?AM","6/5/26, 5:00?PM",53SS,Superviseurs de terrain[600%];
-55,Gestion des déchets R1,2 days,"6/4/26, 8:00?AM","6/5/26, 5:00?PM",53FF,Logisticien
-56,Saisie et compilation des ,3 days,"6/8/26, 8:00?AM","6/10/26, 5:00?PM",53,Agents données et M&E[400%]
-57,JALON M8 : Round 1 terminé,0 days,"6/10/26, 5:00?PM","6/10/26, 5:00?PM",55;56,
-58,9. INTER-ROUND ET REVUE ,16 days,"6/11/26, 8:00?AM","7/2/26, 5:00?PM",,
-59,Revue couverture R1 et plan de ,2 days,"6/11/26, 8:00?AM","6/12/26, 5:00?PM",57,Coordinateur médical;Agents 
-60,[N] Préparation de la revue à mi-,2 days,"6/15/26, 8:00?AM","6/16/26, 5:00?PM",59,Chef de projet;Coordinateur 
-61,[N] Comité de pilotage : revue mi-,1 day,"6/17/26, 8:00?AM","6/17/26, 5:00?PM",60,Chef de projet;Partenaires 
-62,[N] JALON M9 : Revue mi-,0 days,"6/17/26, 5:00?PM","6/17/26, 5:00?PM",61,
-63,Délai réglementaire entre doses ,14 days,"6/11/26, 8:00?AM","6/30/26, 5:00?PM",57,Partenaires externes
+31,JALON M4 : Vaccins reÃ§us au ,0 days,"5/28/26, 5:00 PM","5/28/26, 5:00 PM",30,
+32,5. CHAINE DU FROID ET ,26 days,"4/3/26, 8:00 AM","5/8/26, 5:00 PM",,
+33,Ã‰valuation de la capacitÃ© chaÃ®ne ,3 days,"4/3/26, 8:00 AM","4/6/26, 5:00 PM",16,Responsable chaÃ®ne du froid
+34,Renforcement / rÃ©habilitation des ,7 days,"4/7/26, 8:00 AM","4/15/26, 5:00 PM",33,Responsable chaÃ®ne du froid;
+35,Achat des consommables,6 days,"4/27/26, 8:00 AM","5/4/26, 5:00 PM",21,Logisticien;Responsable admin et 
+36,Plan de transport et distribution,3 days,"4/3/26, 8:00 AM","4/6/26, 5:00 PM",15,Logisticien
+37,PrÃ©positionnement des intrants ,4 days,"5/5/26, 8:00 AM","5/8/26, 5:00 PM",34;35,Logisticien;Superviseurs de 
+38,JALON M5 : Logistique prÃªte,0 days,"5/8/26, 5:00 PM","5/8/26, 5:00 PM",36;37,
+39,6. FORMATION,36 days,"4/3/26, 8:00 AM","5/22/26, 5:00 PM",,
+40,Ã‰laboration des modules et ,4 days,"4/3/26, 8:00 AM","4/7/26, 5:00 PM",16,Coordinateur mÃ©dical
+41,Formation des formateurs (ToT),2 days,"5/14/26, 8:00 AM","5/15/26, 5:00 PM",23;40,Coordinateur mÃ©dical;
+42,Formation des superviseurs,2 days,"5/18/26, 8:00 AM","5/19/26, 5:00 PM",41,Superviseurs de terrain[600%]
+43,Formation vaccinateurs et ,3 days,"5/20/26, 8:00 AM","5/22/26, 5:00 PM",42,Superviseurs de terrain[600%];
+44,JALON M6 : Ã‰quipes formÃ©es,0 days,"5/22/26, 5:00 PM","5/22/26, 5:00 PM",43,
+45,7. MOBILISATION SOCIALE ,10 days,"4/3/26, 8:00 AM","4/16/26, 5:00 PM",,
+46,Ã‰laboration du plan de ,3 days,"4/3/26, 8:00 AM","4/6/26, 5:00 PM",16,Responsable mobilisation sociale
+47,Production des supports,6 days,"4/7/26, 8:00 AM","4/13/26, 5:00 PM",46,Responsable mobilisation sociale
+48,Engagement des leaders et ,4 days,"4/7/26, 8:00 AM","4/11/26, 5:00 PM",46,Responsable mobilisation 
+49,Sensibilisation porte-Ã -porte J-3 ,3 days,"4/14/26, 8:00 AM","4/16/26, 5:00 PM",47;48,Responsable mobilisation 
+50,JALON M7 : CommunautÃ© ,0 days,"4/16/26, 5:00 PM","4/16/26, 5:00 PM",49,
+51,8. MISE EN OEUVRE (ROUND ,9 days,"5/29/26, 8:00 AM","6/10/26, 5:00 PM",,
+52,Briefing prÃ©-campagne et ,1 day,"5/29/26, 8:00 AM","5/29/26, 5:00 PM",31;38;44;50,Chef de projet;Superviseurs de 
+53,Vaccination Round 1,5 days,"6/1/26, 8:00 AM","6/5/26, 5:00 PM",52,Ã‰quipes de vaccination;
+54,Supervision et monitoring ,5 days,"6/1/26, 8:00 AM","6/5/26, 5:00 PM",53SS,Superviseurs de terrain[600%];
+55,Gestion des dÃ©chets R1,2 days,"6/4/26, 8:00 AM","6/5/26, 5:00 PM",53FF,Logisticien
+56,Saisie et compilation des ,3 days,"6/8/26, 8:00 AM","6/10/26, 5:00 PM",53,Agents donnÃ©es et M&E[400%]
+57,JALON M8 : Round 1 terminÃ©,0 days,"6/10/26, 5:00 PM","6/10/26, 5:00 PM",55;56,
+58,9. INTER-ROUND ET REVUE ,16 days,"6/11/26, 8:00 AM","7/2/26, 5:00 PM",,
+59,Revue couverture R1 et plan de ,2 days,"6/11/26, 8:00 AM","6/12/26, 5:00 PM",57,Coordinateur mÃ©dical;Agents 
+60,[N] PrÃ©paration de la revue Ã  mi-,2 days,"6/15/26, 8:00 AM","6/16/26, 5:00 PM",59,Chef de projet;Coordinateur 
+61,[N] ComitÃ© de pilotage : revue mi-,1 day,"6/17/26, 8:00 AM","6/17/26, 5:00 PM",60,Chef de projet;Partenaires 
+62,[N] JALON M9 : Revue mi-,0 days,"6/17/26, 5:00 PM","6/17/26, 5:00 PM",61,
+63,DÃ©lai rÃ©glementaire entre doses ,14 days,"6/11/26, 8:00 AM","6/30/26, 5:00 PM",57,Partenaires externes
 Page 2,,,,,,
 ID,Name,Duration,Start,Finish,Predecessors,Resource Names
-64,Réapprovisionnement des sites ,2 days,"7/1/26, 8:00?AM","7/2/26, 5:00?PM",62;63,Logisticien
-65,10. MISE EN OEUVRE (ROUND ,9 days,"7/1/26, 8:00?AM","7/13/26, 5:00?PM",,
-66,Sensibilisation J-3 (Round 2),2 days,"7/1/26, 8:00?AM","7/2/26, 5:00?PM",63,Responsable mobilisation 
-67,Vaccination Round 2,4 days,"7/3/26, 8:00?AM","7/8/26, 5:00?PM",64;66,"Équipes de vaccination[2,000%];"
-68,Supervision et monitoring R2,4 days,"7/3/26, 8:00?AM","7/8/26, 5:00?PM",67SS,Superviseurs de terrain[600%];
-69,Gestion des déchets R2,2 days,"7/7/26, 8:00?AM","7/8/26, 5:00?PM",67FF,Logisticien
-70,Saisie et compilation des ,3 days,"7/9/26, 8:00?AM","7/11/26, 5:00?PM",67,Agents données et M&E[400%]
-71,JALON M10 : Round 2 terminé,0 days,"7/13/26, 5:00?PM","7/13/26, 5:00?PM",69;70,
-72,11. EVALUATION ET CLOTURE,26 days,"7/14/26, 8:00?AM","8/18/26, 5:00?PM",,
-73,Enquête de couverture (LQAS),4 days,"7/14/26, 8:00?AM","7/18/26, 5:00?PM",71,Agents données et M&E[400%];
-74,Analyse et couverture finale,4 days,"7/20/26, 8:00?AM","7/23/26, 5:00?PM",73,Agents données et M&E[400%];
-75,[N] Bilan financier (prévu vs ,4 days,"7/24/26, 8:00?AM","7/29/26, 5:00?PM",74,Responsable admin et finance;
-76,Atelier leçons apprises,1 day,"7/24/26, 8:00?AM","7/24/26, 5:00?PM",74,Chef de projet;Coordinateur 
-77,[N] Préparation présentation de ,3 days,"7/30/26, 8:00?AM","8/3/26, 5:00?PM",74;75,Chef de projet;Coordinateur 
-78,[N] Comité de pilotage : ,1 day,"8/4/26, 8:00?AM","8/4/26, 5:00?PM",77,Chef de projet;Partenaires 
-79,Rapport final et redevabilité ,6 days,"8/5/26, 8:00?AM","8/12/26, 5:00?PM",74;75;78,Chef de projet;Coordinateur 
-80,Clôture financière et archivage,4 days,"8/13/26, 8:00?AM","8/18/26, 5:00?PM",79,Responsable admin et finance;
-81,JALON M11 : Projet clôturé,0 days,"8/18/26, 5:00?PM","8/18/26, 5:00?PM",80,
+64,RÃ©approvisionnement des sites ,2 days,"7/1/26, 8:00 AM","7/2/26, 5:00 PM",62;63,Logisticien
+65,10. MISE EN OEUVRE (ROUND ,9 days,"7/1/26, 8:00 AM","7/13/26, 5:00 PM",,
+66,Sensibilisation J-3 (Round 2),2 days,"7/1/26, 8:00 AM","7/2/26, 5:00 PM",63,Responsable mobilisation 
+67,Vaccination Round 2,4 days,"7/3/26, 8:00 AM","7/8/26, 5:00 PM",64;66,"Ã‰quipes de vaccination[2,000%];"
+68,Supervision et monitoring R2,4 days,"7/3/26, 8:00 AM","7/8/26, 5:00 PM",67SS,Superviseurs de terrain[600%];
+69,Gestion des dÃ©chets R2,2 days,"7/7/26, 8:00 AM","7/8/26, 5:00 PM",67FF,Logisticien
+70,Saisie et compilation des ,3 days,"7/9/26, 8:00 AM","7/11/26, 5:00 PM",67,Agents donnÃ©es et M&E[400%]
+71,JALON M10 : Round 2 terminÃ©,0 days,"7/13/26, 5:00 PM","7/13/26, 5:00 PM",69;70,
+72,11. EVALUATION ET CLOTURE,26 days,"7/14/26, 8:00 AM","8/18/26, 5:00 PM",,
+73,EnquÃªte de couverture (LQAS),4 days,"7/14/26, 8:00 AM","7/18/26, 5:00 PM",71,Agents donnÃ©es et M&E[400%];
+74,Analyse et couverture finale,4 days,"7/20/26, 8:00 AM","7/23/26, 5:00 PM",73,Agents donnÃ©es et M&E[400%];
+75,[N] Bilan financier (prÃ©vu vs ,4 days,"7/24/26, 8:00 AM","7/29/26, 5:00 PM",74,Responsable admin et finance;
+76,Atelier leÃ§ons apprises,1 day,"7/24/26, 8:00 AM","7/24/26, 5:00 PM",74,Chef de projet;Coordinateur 
+77,[N] PrÃ©paration prÃ©sentation de ,3 days,"7/30/26, 8:00 AM","8/3/26, 5:00 PM",74;75,Chef de projet;Coordinateur 
+78,[N] ComitÃ© de pilotage : ,1 day,"8/4/26, 8:00 AM","8/4/26, 5:00 PM",77,Chef de projet;Partenaires 
+79,Rapport final et redevabilitÃ© ,6 days,"8/5/26, 8:00 AM","8/12/26, 5:00 PM",74;75;78,Chef de projet;Coordinateur 
+80,ClÃ´ture financiÃ¨re et archivage,4 days,"8/13/26, 8:00 AM","8/18/26, 5:00 PM",79,Responsable admin et finance;
+81,JALON M11 : Projet clÃ´turÃ©,0 days,"8/18/26, 5:00 PM","8/18/26, 5:00 PM",80,
 Page 3,,,,,,

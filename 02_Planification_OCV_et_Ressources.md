@@ -3,6 +3,9 @@
 **Directrice de Projet / PMO :** Maria Angels  
 **Cible :** Responsables Logistiques, Bailleurs et Coordinateurs de Terrain  
 
+> [!IMPORTANT]
+> Étude de cas fictive destinée à un portfolio PMO. Les calendriers, coûts et événements décrivent un scénario simulé.
+
 ---
 
 ## 1. NOTE DE CONSOLIDATION DU PLAN DE CHARGE ET GOUVERNANCE
@@ -13,7 +16,7 @@ L'analyse de l'échéancier démontre que l'ajout des nouvelles tâches n'impact
 
 De même, la préparation de la revue à mi-parcours et la tenue du comité de pilotage du jalon M9 s'effectuent durant le délai d'attente inamovible des 14 jours exigés entre les deux doses de vaccin. Trois jours complets de pilotage et de gouvernance se retrouvent ainsi absorbés par le temps d'attente réglementaire. Ce calcul annule tout surcoût calendaire pour la communauté. 
 
-L'allongement total du projet se limite à quatre jours ouvrés, positionnés exclusivement sur la phase de clôture financière. La durée opérationnelle globale se fige sur 100 jours ouvrés, ce qui préserve l'efficience budgétaire et rassure les bailleurs de fonds.
+Dans l'archive finale de référence, le projet couvre 140 jours ouvrés du 2 mars au 11 septembre 2026. Le jalon de clôture opérationnelle est positionné au 9 septembre ; la réserve d'urgence prolonge l'horizon administratif jusqu'au 11 septembre. Les versions baseline et mi-parcours doivent être lues comme des instantanés distincts.
 
 ---
 

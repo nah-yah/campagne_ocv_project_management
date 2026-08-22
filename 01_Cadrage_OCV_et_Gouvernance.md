@@ -3,7 +3,10 @@
 **Directrice de Projet / PMO :** Maria Angels  
 **Date de Démarrage :** 2 Mars 2026  
 **Cible :** 50 000 personnes (2 doses, Couverture ≥ 90 %)  
-**Partenaires :** MSPP (Ministère de la Santé Publique et de la Population), OMS-PAHO, UNICEF, ICG  
+**Partenaires simulés :** MSPP (Ministère de la Santé Publique et de la Population), OMS-PAHO, UNICEF, ICG  
+
+> [!IMPORTANT]
+> Étude de cas fictive destinée à un portfolio PMO. Les besoins, partenaires, résultats et données financières présentés sont simulés.
 
 ---
 
@@ -13,7 +16,7 @@ L'analyse épidémiologique locale confirme une menace majeure de flambée de ch
 
 La stratégie d'intervention repose sur l'administration de deux doses de vaccin par individu. L'objectif d'immunité communautaire fixe le seuil de couverture vaccinale à un minimum de 90 % de la population cible. Le budget prévisionnel est structuré en dollars américains (USD). Le projet prévoit un déploiement d'urgence sur un rythme de travail de 6 jours par semaine (lundi au samedi).
 
-La version 2 du plan de projet intègre sept nouvelles tâches de gouvernance et de redevabilité, ainsi que la sanctuarisation formelle d'une réserve de contingence. L'intégration d'un cadre logique strict, d'un dispositif de suivi M&E (Monitoring and Evaluation) et de comités de pilotage réguliers encadre l'exécution opérationnelle. Le positionnement calendaire de ces revues exploite les temps d'attente incompressibles du projet (tels que l'instruction des dossiers ou le délai réglementaire de 14 jours entre les doses). Ce calcul sanctuarise une durée totale d'exécution d'environ 100 jours ouvrés (4,5 mois) et garantit la conformité aux exigences des bailleurs de fonds internationaux.
+La version 2 du plan de projet intègre sept tâches de gouvernance et de redevabilité, ainsi qu'une réserve de contingence. Le scénario final simulé s'étend du 2 mars au 11 septembre 2026 sur 140 jours ouvrés dans ProjectLibre. Le jalon opérationnel M11 intervient le 9 septembre ; la réserve administrative reste ouverte jusqu'au 11 septembre.
 
 ---
 
@@ -27,7 +30,7 @@ L'apparition de foyers infectieux actifs impose la tenue d'une campagne de vacci
 * **Mesurable :** Atteindre un taux de couverture vaccinale finale supérieur ou égal à 90 % (soit 45 000 personnes complètement vaccinées) vérifié par enquête LQAS.
 * **Atteignable :** Mobiliser 20 équipes de vaccination, 6 superviseurs terrain et les réserves internationales de vaccins de l'ICG.
 * **Pertinent :** Interrompre la transmission de la maladie, réduire la mortalité locale et renforcer le système de santé communautaire.
-* **Temporel :** Projet étalé sur 100 jours ouvrés avec un lancement opérationnel le lundi 2 mars 2026 et un rapport final de clôture en juillet 2026.
+* **Temporel :** Scénario ProjectLibre étalé sur 140 jours ouvrés, du lundi 2 mars au vendredi 11 septembre 2026, réserve administrative incluse.
 
 ### 2.3. Perimetre (Scope)
 **Inclus dans le projet (In-Scope) :**

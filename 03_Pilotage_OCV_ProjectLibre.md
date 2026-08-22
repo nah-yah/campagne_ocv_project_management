@@ -3,17 +3,20 @@
 **Directrice de Projet / PMO :** Maria Angels  
 **Outil mis en avant :** ProjectLibre (Configuration d'urgence : 6 jours ouvrés / semaine)  
 
+> [!IMPORTANT]
+> Étude de cas fictive destinée à un portfolio PMO. Les incidents, résultats sanitaires, coûts et dates ci-dessous sont simulés. Les fichiers baseline, mi-parcours et clôture sont des instantanés distincts.
+
 ---
 
 ## 1. RAPPORT DE PILOTAGE DE CRISE ET CLOTURE EVM
 
-L'analyse d'avancement établie à la date d'état du 15 mai 2026 confirme l'achèvement complet du premier tour de vaccination (Round 1). Les indicateurs financiers relèvent une Valeur Acquise stricte, en adéquation parfaite avec la Valeur Planifiée de la Ligne de Base. L'indice de performance des coûts (CPI) s'établit à 1.0.
+Le scénario de crise ci-dessous illustre une décision de pilotage pédagogique. L'export `Mid-Project` représente un état intermédiaire distinct ; il ne doit pas être combiné avec les valeurs de l'archive de clôture. Les indicateurs EVM doivent être recalculés pour chaque date d'état avant toute conclusion sur le CPI ou le SPI.
 
 L'analyse logistique de la période d'inter-round détecte la matérialisation du risque R02. Une instabilité de la chaîne du froid dans deux dépôts périphériques exige l'intervention urgente d'équipes techniques supplémentaires pour réhabiliter les compresseurs. Le diagnostic de la Valeur Acquise sous ProjectLibre calcule un coût final estimé (EAC) supérieur de 12 500 dollars au budget initialement alloué en charte.
 
-La direction du projet résout cet écart par l'activation directe de la ligne budgétaire de réserve d'urgence. Le prélèvement de 12 500 dollars sur la provision financière de la tâche `[PROVISION] Réserve d'Urgence Humanitaire` (Ligne 24) neutralise le surcoût de la réparation sans solliciter de rallonge auprès du bailleur de fonds. Le rétablissement instantané des équipements frigorifiques garantit l'intégrité des vaccins de la seconde dose. Le jalon de démarrage du Round 2 s'exécute à la date contractuelle fixée au 29 mai 2026.
+La direction du projet résout cet écart par l'activation directe de la ligne budgétaire de réserve d'urgence. Le prélèvement de 12 500 dollars sur la provision financière de la tâche `[PROVISION] Réserve d'Urgence Humanitaire` (Ligne 24) neutralise le surcoût de la réparation sans solliciter de rallonge auprès du bailleur de fonds. Le rétablissement instantané des équipements frigorifiques garantit l'intégrité des vaccins de la seconde dose. Dans l'archive finale de référence, le Round 2 démarre le 22 juillet 2026.
 
-Le bilan de clôture arrêté au 11 septembre 2026 valide un taux d'achèvement de 100 % sur l'ensemble des 81 lignes du WBS (durée totale de 140 jours). L'audit des comptes fige l'équilibre parfait des indicateurs. La Valeur Planifiée (PV), la Valeur Acquise (EV) et le Coût Réel Final (AC) s'alignent sur le montant du budget entériné. Les indices de performance calendaire (SPI) et budgétaire (CPI) atteignent le score absolu de 1.0. L'archive du fichier ProjectLibre livre une photographie irréprochable du projet tel que construit.
+Le scénario de clôture arrêté au 11 septembre 2026 porte les 81 lignes du WBS à 100 % sur une durée ProjectLibre de 140 jours. Cette conclusion appartient exclusivement à l'archive `Cloture`. Les exports EVM intermédiaires conservent leurs propres écarts et ne permettent pas, sans recalcul à date constante, d'affirmer que PV, EV et AC sont identiques ou que SPI et CPI valent 1,0.
 
 ---
 
